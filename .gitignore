@@ -1,0 +1,5 @@
+﻿_test_output/
+__pycache__/
+*.pyc
+*.blend1
+.DS_Store

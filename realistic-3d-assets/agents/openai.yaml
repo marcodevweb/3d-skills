@@ -1,0 +1,6 @@
+interface:
+  display_name: "Realistic 3D Assets"
+  short_description: "Procedural 3D modeling, PBR materials, Cycles QA, LODs, and glTF export via Blender Python"
+  default_prompt: "Use $realistic-3d-assets to build a realistic 3D game asset with Blender Python, PBR materials, Cycles renders, LODs, and glTF export."
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,19 @@
+{
+  "asset": "asset_name",
+  "category": "prop",
+  "master_blend": "",
+  "exports": {
+    "master_gltf": "",
+    "master_glb": "",
+    "obj": "",
+    "fbx": ""
+  },
+  "collision_ucx": "",
+  "lods": [],
+  "total_vertices": 0,
+  "total_triangles": 0,
+  "texture_resolution": "2k",
+  "source_textures": [],
+  "target_hardware": "GTX 1650 4GB",
+  "license": "CC0 / Original procedural"
+}
